@@ -1,0 +1,1 @@
+<img src="{{asset('Public/Admin-asset/images/nexapi2-removebg-preview.png')}}" alt="Logo" style="height: 150px; width: 200px;">
